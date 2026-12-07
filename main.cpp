@@ -1,7 +1,7 @@
 
 #include <SFML/Graphics.hpp>
 #include <iostream>
-#include <"ComplexPlane.h">
+#include "ComplexPlane.h"
 
 using namespace sf;
 using namespace std;
@@ -15,7 +15,7 @@ int main() {
 	ComplexPlane plane(pixelWidth, pixelHeight);
 
 	Font font;
-	font.loadFromfile("LongTime.tff"); 
+	font.loadFromFile("LongTime.tff"); 
 	Text text;
 	text.setFont(font);
 
@@ -24,7 +24,7 @@ int main() {
 		Event event;
 		while (window.pollEvent(event)) {
 			if (event.type == Event::Closed) {
-				window.close;
+				window.close();
 			}
 			if (event.type == sf::Event::MouseButtonPressed) {
 				if (event.mouseButton.button == sf::Mouse::Left) {
