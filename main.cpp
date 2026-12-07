@@ -14,7 +14,7 @@ int main() {
 	ComplexPlane plane(pixelWidth, pixelHeight);
 
 	Font font;
-	font.loadFromFile("LongTime.tff"); 
+	font.loadFromFile("LongTime.ttf"); 
 	Text text;
 	text.setFont(font);
 	text.setCharacterSize(25);
