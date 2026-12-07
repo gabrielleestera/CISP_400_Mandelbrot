@@ -18,6 +18,8 @@ int main() {
 	font.loadFromFile("LongTime.tff"); 
 	Text text;
 	text.setFont(font);
+	text.setCharacterSize(25);
+	text.setFillColor(Color::White);
 
 	while (window.isOpen()) {
 		///Input
