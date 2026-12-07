@@ -1,7 +1,6 @@
-
+#include "ComplexPlane.h"
 #include <SFML/Graphics.hpp>
 #include <iostream>
-#include "ComplexPlane.h"
 
 using namespace sf;
 using namespace std;
